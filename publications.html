@@ -102,7 +102,7 @@
     .outro-box {
       background: rgba(251, 252, 250, 0.7);
       backdrop-filter: blur(8px);
-      padding: 40px;
+      padding: 0px;
       border: 0px solid #e0e9e3;
       border-radius: 3px;
     }
@@ -133,7 +133,8 @@
         <small>Data Science & Analytics</small>
       </div>
     </div>
-    <nav class="nav">
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav" id="navMenu">
       <a href="index.html">Home</a>
       <a href="expertise.html">Expertise</a>
       <a href="publications.html">Publications</a>
@@ -300,6 +301,21 @@
       </p>
     </div>
   </div>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
 
 </body>
 </html>
