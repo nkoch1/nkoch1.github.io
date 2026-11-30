@@ -76,7 +76,7 @@ p {
 .name small {
   font-size: 0.75rem;
   opacity: 0.9;
-  color: #142a33;
+  color: white;
   text-transform: uppercase;
   letter-spacing: 0.5px;
   font-weight: 500;
@@ -88,7 +88,7 @@ p {
 }
 
 .nav a {
-  color: #142a33;
+  color: white;
   text-decoration: none;
   font-size: 1.5rem;
   font-weight: 500;
@@ -97,6 +97,7 @@ p {
 
 .nav a:hover {
   opacity: 0.8;
+  color: #142a33;
 }
 
 /* Responsive */
