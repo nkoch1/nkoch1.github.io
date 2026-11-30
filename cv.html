@@ -4,124 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CV - Nils A. Koch</title>
+  <link rel="stylesheet" href="style.css">
   <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    
-    body {
-      margin: 0;
-      background: #fbfcfa;
-      color: #142a33;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      position: relative;
-      overflow-x: hidden;
-    }
-
-
-
-    a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; }
-    p { margin: 0; }
-
-    .header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 22px 6%;
-      border-bottom: 1px solid #e1e9e5;
-      background: rgba(251, 252, 250, 0.98);
-      backdrop-filter: blur(10px);
-      position: relative;
-      z-index: 10;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 11px;
-    }
-
-    .mark {
-      display: grid;
-      width: 41px;
-      height: 41px;
-      place-items: center;
-      background: linear-gradient(135deg, #1e3a5f 0%, #0f1d2d 100%);
-      color: #fff;
-      font-family: Georgia, serif;
-      font-size: 1rem;
-      font-weight: bold;
-      border-radius: 3px;
-    }
-
-    .name {
-      font-size: 0.95rem;
-      font-weight: 750;
-      letter-spacing: -0.025em;
-    }
-
-    .name small {
-      display: block;
-      margin-top: 3px;
-      color: #4d6a64;
-      font-size: 0.59rem;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    .nav {
-      display: flex;
-      gap: 25px;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: #3a5153;
-      align-items: center;
-    }
-
-    .nav a {
-      text-decoration: none;
-      color: inherit;
-      transition: color 0.2s;
-    }
-
-    .nav a:hover {
-      text-decoration: underline;
-      text-underline-offset: 4px;
-      color: #183d3a;
-    }
-
     .content {
-      max-width: 950px;
+      max-width: 1200px;
       margin: 60px auto;
       padding: 0 6%;
-    }
-
-    .page-title {
-      font-size: 3rem;
-      font-weight: 650;
-      letter-spacing: -0.055em;
-      line-height: 1.1;
-      margin-bottom: 30px;
-      color: #142a33;
     }
 
     .intro-box {
       background: rgba(251, 252, 250, 0.7);
       backdrop-filter: blur(8px);
-      padding: 40px;
-      border: 1px solid #e0e9e3;
+      padding: 0px;
+      border: 0px solid #e0e9e3;
       border-radius: 3px;
       margin-bottom: 10px;
-    }
-
-    .page-intro {
-      font-size: 1.1rem;
-      color: #4f6262;
-      line-height: 1.8;
-      max-width: 700px;
-      margin-bottom: 30px;
+      font-size: 1.75rem;
     }
 
     .section {
@@ -129,14 +27,14 @@
     }
 
     .section-title {
-      font-size: 1.3rem;
+      font-size: 1.75rem;
       font-weight: 700;
       margin: 0 0 20px 0;
-      color: #142a33;
+      color: #39766b;
     }
 
     .section-divider {
-      border-top: 1px solid #e0e9e3;
+      border-top: 2px solid #39766b;
       margin: 10px 0;
     }
 
@@ -145,26 +43,26 @@
       background: rgba(251, 252, 250, 0.7);
       backdrop-filter: blur(8px);
       padding: 25px;
-      border: 1px solid #e0e9e3;
+      border: 1.5px solid #39766b;
       border-radius: 3px;
     }
 
     .cv-entry-title {
-      font-size: 1.1rem;
+      font-size: 1.4rem;
       font-weight: 700;
-      color: #142a33;
+      color: #39766b;
       margin: 0 0 5px 0;
     }
 
     .cv-entry-meta {
-      font-size: 0.9rem;
-      color: #4f6262;
+      font-size: 1.2rem;
+      color: #142a33;
       font-weight: 600;
       margin: 0 0 5px 0;
     }
 
     .cv-entry-location {
-      font-size: 0.85rem;
+      font-size: 1rem;
       color: #4f6262;
       margin: 0 0 10px 0;
     }
@@ -197,10 +95,11 @@
       left: 0;
       color: #39766b;
       font-weight: 700;
+      font-size: 1.75rem;
     }
 
     .education-item {
-      font-size: 0.95rem;
+      font-size: 1.4rem;
       color: #4f6262;
       line-height: 1.8;
       margin-bottom: 15px;
@@ -222,7 +121,7 @@
       background: rgba(251, 252, 250, 0.7);
       backdrop-filter: blur(8px);
       padding: 20px;
-      border: 1px solid #e0e9e3;
+      border: 1.5px solid #39766b;
       border-radius: 3px;
     }
 
@@ -240,26 +139,6 @@
     }
 
     @media (max-width: 768px) {
-      .header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 15px;
-        padding: 20px;
-      }
-
-      .nav {
-        flex-wrap: wrap;
-        gap: 15px;
-      }
-
-      .page-title {
-        font-size: 2.2rem;
-      }
-
-      .section-title {
-        font-size: 1.5rem;
-      }
-
       .skills-grid {
         grid-template-columns: 1fr;
       }
@@ -290,11 +169,12 @@
       <h1 class="page-title">Curriculum Vitae</h1>
     </div>
 
+    <div class="section-divider"></div>
     <!-- Education Section -->
     <div class="section">
       <h2 class="section-title">Education</h2>
       <div class="education-item">
-        <span class="education-degree">Ph.D in Neuroscience</span>, McGill University, (August 2026)
+        <span class="education-degree">Ph.D in Neuroscience</span>, McGill University, 2026
       </div>
       <div class="education-item">
         <span class="education-degree">M.Sc. in Neural and Behavioural Sciences</span>, Eberhard Karl University of Tübingen, 2021
@@ -392,39 +272,6 @@
 
     <div class="section-divider"></div>
 
-    <!-- Research Experience Section -->
-    <div class="section">
-      <h2 class="section-title">Research Experience</h2>
-
-      <div class="cv-entry">
-        <div class="cv-entry-title">PhD in Neuroscience</div>
-        <div class="cv-entry-meta">09/2021 – 06/2026</div>
-        <div class="cv-entry-location">Exploring the Influence of Intrinsic Neuronal Properties on Circuit Dynamics: A Modeling Approach<br>Dr. Anmar Khadra, Integrated Program in Neuroscience, McGill University; Montreal, Canada</div>
-        <ul>
-          <li>Explored the role of intrinsic neuronal properties in circuit dynamics in the cerebellum and prefrontal cortex using computational and mathematical approaches and analysis of diverse datasets</li>
-          <li>Conceptualized and performed primary research testing hypotheses using computational techniques and models</li>
-          <li>Managed and coordinated projects with multiple stakeholders</li>
-          <li>Communicated research results with collaborators and at colleagues conferences</li>
-          <li>Supervised, trained and mentored students to foster their scientific skills, thinking and communication</li>
-          <li>Authored 3 publications to explain mechanistic insights into neuronal activity</li>
-        </ul>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-entry-title">Master Thesis</div>
-        <div class="cv-entry-meta">02/2021 – 08/2021</div>
-        <div class="cv-entry-location">Computational Modelling of the Effects of Ionic Current Alterations on Neuronal Firing in the Context of KCNA1-associated Episodic Ataxia Type 1<br>Dr. Jan Benda, Eberhard Karls Universität Tübingen; Tübingen</div>
-        <ul>
-          <li>Examined the effects of genetic episodic ataxia and epilepsy on neurons with computational models</li>
-          <li>Developed an in silico drug screening paradigm for personalized medicine approaches that integrated diverse datasets</li>
-          <li>Coordinated and communicated with diverse partners including neurologists, clinical scientists and experimentalists</li>
-          <li>Authored 3 peer-reviewed publications providing insight into channelopathies for neurologists</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="section-divider"></div>
-
     <!-- Skills Section -->
     <div class="section">
       <h2 class="section-title">Skills</h2>
@@ -454,7 +301,7 @@
         <div class="skill-category">
           <div class="skill-category-title">Certificates</div>
           <div class="skill-category-content">
-            Machine Learning in Production (DeepLearning.AI), Specialization in Machine Learning (DeepLearning.AI)
+            Machine Learning in Production (DeepLearning.AI), Specialization in Machine Learning (DeepLearning.AI), GCP for Clinical Trials with Investigational Drugs and Biologics (ICH Focus) Course (CITI Program)
           </div>
         </div>
       </div>
