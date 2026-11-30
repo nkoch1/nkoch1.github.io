@@ -11,11 +11,11 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Neuroscience, McGill University, (August 2026)
+* Ph.D in Neuroscience, McGill University, 2026
 * M.Sc. in Neural and Behavioural Sciences, Eberhard Karl University of Tübingen, 2021
 * B.Sc.(Hons) in Neuroscience, University of Alberta, 2019
 
-Work Experience
+Experience
 ======
 * **Innodem Neurosciences** <br>
   *Scientific Advisor, Computational Neuroscience Expert (2024 – present)*<br>
@@ -27,7 +27,8 @@ Work Experience
   * Managed multiple projects concurrently and coordinated with the CEO and Vice President of Research to meet tight timelines under the oversight of regulatory bodies
   * Authored 4 peer-reviewed publications
   
-  Provide comprehensive expertise in the research and development of eye-tracking analysis for assessment of neurological disorder progression including data analysis and interpretation, data  visualization, statistical and machine learning analysis, and biomarker development leading to 4 peer-reviewed publications. Additionally provided evidence- and literature-based analysis for decision relating to product strategy and long-term development including feasibility analysis. This involved integration of multi-modal longitudinal datasets for development of detection and diagnosis pipelines as well as disease biomarkers using machine learning and statistical analysis that was relied on for decisions that directly affected ongoing projects as well as working on multiple projects concurrently and coordination with the CEO and Vice President of Research to meet tight timelines under the oversight of regulatory bodies. The analysis and machine learning approaches that I developed at Innodem Neuroscience have contributed directly to the “software as a medical device” product the company provides as well as clinical trials.
+  [//]: # Provide comprehensive expertise in the research and development of eye-tracking analysis for assessment of neurological disorder progression including data analysis and interpretation, data  visualization, statistical and machine learning analysis, and biomarker development leading to 4 peer-reviewed publications. Additionally provided evidence- and literature-based analysis for decision relating to product strategy and long-term development including feasibility analysis. This involved integration of multi-modal longitudinal datasets for development of detection and diagnosis pipelines as well as disease biomarkers using machine learning and statistical analysis that was relied on for decisions that directly affected ongoing projects as well as working on multiple projects concurrently and coordination with the CEO and Vice President of Research to meet tight timelines under the oversight of regulatory bodies. The analysis and machine learning approaches that I developed at Innodem Neuroscience have contributed directly to the “software as a medical device” product the company provides as well as clinical trials.
+
 
 
 Research experience

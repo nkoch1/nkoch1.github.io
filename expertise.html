@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expertise - Nils A. Koch</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .content {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 6%;
+    }
+
+    .page-title {
+      font-size: 4rem;
+      font-weight: 650;
+      letter-spacing: -0.055em;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      color: #142a33;
+    }
+
+    .page-intro {
+      font-size: 1.25rem;
+      color: #4f6262;
+      line-height: 1.75;
+      max-width:1200px;
+      margin-bottom: 0px;
+    }
+
+    .expertise-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      margin-bottom: 15px;
+    }
+
+    .expertise-card {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 35px;
+      border: 2px solid #39766b;
+      border-radius: 3px;
+    }
+
+    .expertise-card h2 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0 0 15px 0;
+      color: #39766b;
+    }
+
+    .expertise-card p {
+      color: #4f6262;
+      font-size: 1.25rem;
+      line-height: 1.5;
+      margin-bottom: 15px;
+    }
+
+    .expertise-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 15px 0 0 0;
+      color: #536666;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .expertise-card li {
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .expertise-card li:before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #39766b;
+      font-weight: 700;
+    }
+
+    .section-divider {
+      border-top: 2px solid #39766b;
+      margin: 50px -10px;
+    }
+
+    .intro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 0px;
+      border: 0px solid #e0e9e3;
+      border-radius: 3px;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+
+    .outro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 0px;
+      border: 0px solid #39766b;
+      border-radius: 3px;
+      
+    }
+
+    .outro-box h2 {
+      /* font-size: 2.5rem;
+      line-height: 1.2;
+      margin-bottom: 1.5rem; */
+      color: #39766b;
+    }
+
+
+    @media (max-width: 1000px) {
+      .expertise-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .page-title {
+        font-size: 2.5rem;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .content {
+        padding: 0 20px;
+      }
+
+      .page-title {
+        font-size: 2rem;
+        /* border: 0px solid #e0e9e3; */
+      }
+
+      .expertise-card {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="mark">NK</div>
+      <div class="name">
+        Nils A. Koch
+        <small>Data Science & Analytics</small>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="expertise.html">Expertise</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="intro-box">
+      <h1 class="page-title">Expertise</h1>
+      <p class="page-intro">My work focuses on translating complex data challenges into actionable insights. With experience across digital health, computational biology, and machine learning, I develop robust solutions for research and clinical applications.</p>
+    </div>
+
+    <div class="expertise-grid">
+
+      <div class="expertise-card">
+        <h2>Data Strategy & Analytics</h2>
+        <p>Designing data collection and analysis strategies that align research objectives with implementation constraints.</p>
+        <ul>
+          <li>Study design and statistical planning</li>
+          <li>Data management and quality assurance</li>
+          <li>Analytics roadmap development</li>
+          <li>Stakeholder communication and reporting</li>
+        </ul>
+      </div>
+
+
+      <div class="expertise-card">
+        <h2>Applied Machine Learning</h2>
+        <p>Building robust, evidence-based data pipelines for research translation and product development with emphasis on interpretability.</p>
+        <ul>
+          <li>Feature engineering and selection</li>
+          <li>Model development and validation</li>
+          <li>Pipeline automation and reproducibility</li>
+          <!-- <li>Performance monitoring and optimization</li> -->
+        </ul>
+      </div>
+
+      <div class="expertise-card">
+        <h2>Digital Biomarkers</h2>
+        <p>Developing detection and classification approaches from real-world digital health data to identify meaningful clinical endpoints.</p>
+        <ul>
+          <li>Sensor data analysis and signal processing</li>
+          <!-- <li>Pattern recognition in continuous monitoring</li> -->
+          <li>Clinical validation and regulatory considerations</li>
+          <li>Real-world evidence generation</li>
+        </ul>
+      </div>
+
+
+      <div class="expertise-card">
+        <h2>Computational Modelling</h2>
+        <p>Exploring how intrinsic neuronal properties shape circuit dynamics, function, and emergent behavior at multiple scales.</p>
+        <ul>
+          <li>Biophysical and phenomenological modeling</li>
+          <li>Circuit-level dynamics and emergent properties</li>
+          <li>Parameter optimization and sensitivity analysis</li>
+          <!-- <li>Systems-level behavior prediction</li> -->
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <div class="outro-box">
+      <h2 style="font-size: 1.5rem; margin-bottom: 20px;">Technical Stack</h2>
+      <p style="color: #4f6262; line-height: 1.8; margin-bottom: 40px;">
+        Python • R • MATLAB • Machine Learning (scikit-learn, TensorFlow, PyTorch) • Statistical Analysis • Data Visualization (matplotlib, plotly) • SQL & Databases • Version Control (Git) • Computational Biology Tools • Signal Processing
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>

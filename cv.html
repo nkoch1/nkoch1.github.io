@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV - Nils A. Koch</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .content {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 6%;
+    }
+
+    .intro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 0px;
+      border: 0px solid #e0e9e3;
+      border-radius: 3px;
+      margin-bottom: 10px;
+      font-size: 1.75rem;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0 0 20px 0;
+      color: #39766b;
+    }
+
+    .section-divider {
+      border-top: 2px solid #39766b;
+      margin: 10px 0;
+    }
+
+    .cv-entry {
+      margin-bottom: 20px;
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 25px;
+      border: 1.5px solid #39766b;
+      border-radius: 3px;
+    }
+
+    .cv-entry-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #39766b;
+      margin: 0 0 5px 0;
+    }
+
+    .cv-entry-meta {
+      font-size: 1.2rem;
+      color: #142a33;
+      font-weight: 600;
+      margin: 0 0 5px 0;
+    }
+
+    .cv-entry-location {
+      font-size: 1rem;
+      color: #4f6262;
+      margin: 0 0 10px 0;
+    }
+
+    .cv-entry-description {
+      font-size: 0.95rem;
+      color: #4f6262;
+      line-height: 1.7;
+      margin: 0 0 12px 0;
+    }
+
+    .cv-entry ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0 0;
+      color: #536666;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+
+    .cv-entry li {
+      padding-left: 20px;
+      position: relative;
+      margin-bottom: 8px;
+    }
+
+    .cv-entry li:before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      top: -0.2rem;
+      line-height: 1;
+      color: #39766b;
+      font-weight: 700;
+      font-size: 1.75rem;
+    }
+
+    .education-item {
+      font-size: 1.4rem;
+      color: #4f6262;
+      line-height: 1.8;
+      margin-bottom: 15px;
+    }
+
+    .education-degree {
+      font-weight: 700;
+      color: #142a33;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .skill-category {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 20px;
+      border: 1.5px solid #39766b;
+      border-radius: 3px;
+    }
+
+    .skill-category-title {
+      font-weight: 700;
+      color: #142a33;
+      margin-bottom: 10px;
+      font-size: 0.95rem;
+    }
+
+    .skill-category-content {
+      font-size: 0.9rem;
+      color: #4f6262;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 768px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="mark">NK</div>
+      <div class="name">
+        Nils A. Koch
+        <small>Data Science & Analytics</small>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="expertise.html">Expertise</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="intro-box">
+      <h1 class="page-title">Curriculum Vitae</h1>
+    </div>
+
+    <div class="section-divider"></div>
+    <!-- Education Section -->
+    <div class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="education-item">
+        <span class="education-degree">Ph.D in Neuroscience</span>, McGill University, 2026
+      </div>
+      <div class="education-item">
+        <span class="education-degree">M.Sc. in Neural and Behavioural Sciences</span>, Eberhard Karl University of Tübingen, 2021
+      </div>
+      <div class="education-item">
+        <span class="education-degree">B.Sc.(Hons) in Neuroscience</span>, University of Alberta, 2019
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+    <div class="section">
+      <h2 class="section-title">Work Experience</h2>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Consultant, Analytics and Data</div>
+        <div class="cv-entry-meta">Innodem Neurosciences</div>
+        <div class="cv-entry-location">Sep 2024 - Present | Montreal, Quebec, Canada</div>
+        <div class="cv-entry-description">
+          Work directly with clinical, product, data, and external partner stakeholders to translate research questions and product needs into structured analytical plans and decision-ready deliverables. Support collaborator-facing data interpretation and evidence workflows tied to Innodem's Novartis Canada collaboration, with a focus on clear communication, cross-functional alignment, and actionable insights.
+        </div>
+        <ul>
+          <li><strong>Leadership:</strong> Lead analytical quality control for biomarker evidence generation, including model validation, robustness checks, uncertainty assessment, and interpretation review prior to stakeholder delivery reducing analytic process gaps by 10%.</li>
+          <li><strong>Executive Communication:</strong> Present monthly recommendations to executive leadership on analytical feasibility, risk, priorities, and implications leading to a 30% reduction in ETNA-MS product and evidence-generation roadmap decision timelines.</li>
+          <li><strong>Cross-functional Collaboration:</strong> Support collaborator-facing data interpretation and evidence workflows tied to Innodem's Novartis Canada collaboration leading to Health Canada SaMD approval and two high-impact journal publications</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Data Scientist</div>
+        <div class="cv-entry-meta">Innodem Neurosciences</div>
+        <div class="cv-entry-location">May 2023 - Aug 2024 | Montreal, Quebec, Canada</div>
+        <div class="cv-entry-description">
+          Engaged in the development and implementation of advanced machine learning algorithms to support complex data analysis and evidence generation. Managed and collaborated on cross-functional projects, contributing to innovative research and the development of biomarkers and algorithms for a SaMD product, with a focus on clear execution, technical rigor, and actionable outcomes.
+        </div>
+        <ul>
+          <li><strong>Biomarker Development:</strong> Developed and validated a biomarker classifier by engineering eye-tracking features to achieve 94% AUC to support cognition and Parkinson's disease-severity evidence generation.</li>
+          <li><strong>Cross-functional Collaboration:</strong> Partnered with clinical, product, and data teams to map model outputs to practical study and product decisions resulting in actionable insights to decrease product timelines by 10%.</li>
+          <li><strong>Communication & Data Visualization:</strong> Converted complex model outputs into concise, executive-ready visualizations and narratives for technical and non-technical stakeholders reducing revision cycles by half.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Data Scientist</div>
+        <div class="cv-entry-meta">McGill University</div>
+        <div class="cv-entry-location">Sep 2021 - Aug 2026 | Montreal, Quebec, Canada</div>
+        <div class="cv-entry-description">
+          Spearheaded the development of statistical models, analytic workflows, and machine learning approaches for complex data analysis. Coordinated and led cross-functional projects contributing to cutting-edge neuroscience research, with a focus on rigorous analysis, collaboration, and actionable scientific insights.
+        </div>
+        <ul>
+          <li><strong>Data Analysis:</strong> Led multi-year analytical projects from problem definition through study design, statistical modeling, interpretation, and delivery across interdisciplinary teams leading to three high-impact industry publications.</li>
+          <li><strong>Project Management:</strong> Managed five collaborative projects involving clinical/biomedical data and ML analysis, as well as statistical modelling resulting in 20% increase in collaboration.</li>
+          <li><strong>Best Practices:</strong> Built reusable analysis and documentation approaches to improve consistency and scalability across projects cutting project start-up time by 50%.</li>
+          <li><strong>Employee Development:</strong> Supervised a team of four and mentored ten junior researchers on analytical rigor, reproducible workflows, and communication standards leading to a 30% improvement in workforce productivity.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Computational Biologist</div>
+        <div class="cv-entry-meta">University of Tuebingen</div>
+        <div class="cv-entry-location">Feb 2021 - Aug 2021 | Tübingen, Baden-Württemberg, Germany</div>
+        <div class="cv-entry-description">
+          Contributed data analysis and machine learning approaches to a cross-functional bench-to-bedside team developing personalized neurology solutions. Applied data science methodologies and machine learning techniques to strengthen a cross-functional personalized medicine treatment strategy and support evidence-based decision-making.
+        </div>
+        <ul>
+          <li><strong>Statistical Modelling:</strong> Developed a statistical and machine-learning workflow to support treatment stratification in personalized neurology reducing decision uncertainty by half.</li>
+          <li><strong>Treatment Streamlining:</strong> Delivered subgroup-focused analytical recommendations to multidisciplinary clinical collaborators that increased treatment pipeline efficiency by 40%.</li>
+          <li><strong>Workflow automation:</strong> Automated analysis across thousands of simulation outputs, improving quadrupling throughput and reproducibility of team-wide comparisons.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Research Assistant - Systems Neuroscience & Neuroengineering</div>
+        <div class="cv-entry-meta">Max Planck Institutes Tübingen</div>
+        <div class="cv-entry-location">Nov 2020 - Feb 2021 | Tübingen, Baden-Württemberg, Germany</div>
+        <ul>
+          <li>Analyzed high-dimensional behavioral imaging data using computer vision methods, including template matching and pose estimation.</li>
+          <li>Supported quantitative analysis of larval zebrafish behavior to study how sensory cues influence decision-making and behavioral state transitions.</li>
+          <li>Collaborated with biologists, engineers, and physicists in an interdisciplinary neuroengineering environment.</li>
+          <li>Contributed to experimental troubleshooting, data interpretation, and communication of technical results across scientific disciplines</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Research Assistant - Institute of Neurobiology</div>
+        <div class="cv-entry-meta">University of Tuebingen</div>
+        <div class="cv-entry-location">Sep 2020 - Nov 2020 | Tübingen, Baden-Württemberg, Germany</div>
+        <ul>
+          <li>Developed and analyzed computational neuron models to evaluate how biophysical parameter changes alter firing phenotypes.</li>
+          <li>Used simulation-based analysis to connect ion channel and membrane current properties with interpretable neuronal response patterns.</li>
+          <li>Supported computational neuroscience research focused on excitability, firing dynamics, and mechanistic interpretation of model behavior.</li>
+          <li>Built a foundation for later machine learning and in-silico screening work on ion channel mutations and disease-relevant neuronal phenotypes.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- Skills Section -->
+    <div class="section">
+      <h2 class="section-title">Skills</h2>
+      
+      <div class="skills-grid">
+        <div class="skill-category">
+          <div class="skill-category-title">Technical</div>
+          <div class="skill-category-content">
+            Data analysis, computational modelling, statistical analysis, machine learning, data visualization, biomarker development, data pipelines, technical communication and writing, high proficiency in Windows and Linux
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-title">Programming</div>
+          <div class="skill-category-content">
+            Python (scikit-learn, PyTorch, TensorFlow), Julia, MATLAB, LaTeX, R, HPC clusters, Git, Bash, Unix/Linux
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-title">Languages</div>
+          <div class="skill-category-content">
+            English, German (C1)
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-title">Certificates</div>
+          <div class="skill-category-content">
+            Machine Learning in Production (DeepLearning.AI), Specialization in Machine Learning (DeepLearning.AI), GCP for Clinical Trials with Investigational Drugs and Biologics (ICH Focus) Course (CITI Program)
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+
+    <!-- Teaching Section -->
+    <div class="section">
+      <h2 class="section-title">Teaching & Mentoring</h2>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">CAMBAM Workshop</div>
+        <div class="cv-entry-meta">June 2023</div>
+        <div class="cv-entry-description">
+          Exploring Single Neuron Excitability with Mathematical and Computational Methods • <a href="https://github.com/nkoch1/CAMBAM_Workshop_Neuron_Excitability.git" style="color: #39766b; font-weight: 600; text-decoration: underline;">Github</a>
+        </div>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Teaching Assistant</div>
+        <ul>
+          <li>Phgy 212 (2025) • McGill University</li>
+          <li>Phgy 2013 (2026) • McGill University</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Grader</div>
+        <ul>
+          <li>Math 437/537 (2023, 2024) • McGill University</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-title">Invigilator</div>
+        <ul>
+          <li>Phgy 209 (2021, 2022) • McGill University</li>
+          <li>Phgy 210 (2022, 2023) • McGill University</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
