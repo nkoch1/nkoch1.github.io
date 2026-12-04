@@ -1,9 +1,43 @@
+---
+layout: none
+permalink: /
+redirect_from:
+  - /about/
+  - /about.html
+title: "Nils A. Koch | Computational Neuroscientist & Biomedical Data Scientist"
+description: "Nils A. Koch is a computational neuroscientist and biomedical data scientist specializing in digital biomarkers, computational neuroscience, and applied machine learning."
+---
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification | escape }}">{% endif %}
+  {% if site.bing_site_verification %}<meta name="msvalidate.01" content="{{ site.bing_site_verification | escape }}">{% endif %}
   <title>Nils A. Koch - Biomedical Data Scientist</title>
+  <meta name="description" content="Nils A. Koch is a computational neuroscientist and biomedical data scientist specializing in digital biomarkers, computational neuroscience, and applied machine learning.">
+  <link rel="canonical" href="https://nkoch1.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nils A. Koch | Computational Neuroscientist &amp; Biomedical Data Scientist">
+  <meta property="og:description" content="Computational neuroscience, digital biomarkers, biomedical data science, and applied machine learning.">
+  <meta property="og:url" content="https://nkoch1.github.io/">
+  <meta property="og:image" content="https://nkoch1.github.io/images/NKoch_small.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nils A. Koch | Computational Neuroscientist &amp; Biomedical Data Scientist">
+  <meta name="twitter:description" content="Computational neuroscience, digital biomarkers, biomedical data science, and applied machine learning.">
+  <meta name="twitter:image" content="https://nkoch1.github.io/images/NKoch_small.png">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://nkoch1.github.io/#person",
+      "name": "Nils A. Koch",
+      "url": "https://nkoch1.github.io/",
+      "image": "https://nkoch1.github.io/images/NKoch_small.png",
+      "jobTitle": "Computational Neuroscientist and Biomedical Data Scientist",
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+  </script>
   <link rel="stylesheet" href="style.css">
   <style>
     /* Hero Section */
@@ -244,7 +278,7 @@
     <div class="hero-right">
       <figure class="photo-container">
         <div class="photo-frame"></div>
-        <img src="images/NKoch_small.png" alt="Nils A. Koch" class="photo">
+        <img src="images/NKoch_small.png" alt="Nils Koch" class="photo">
         <figcaption class="photo-caption">Analytics & Strategy Professional</figcaption>
       </figure>
     </div>
