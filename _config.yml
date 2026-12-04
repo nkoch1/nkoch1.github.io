@@ -50,8 +50,8 @@ atom_feed:
   path                   : # blank (default) uses feed.xml
 
 # SEO Related
-google_site_verification : <meta name="google-site-verification" content="rsmBkezH1BNOykrU5ciONWPORUwbNq18zHrJqVkjWkc" />
-bing_site_verification   : <meta name="msvalidate.01" content="7ABE055262A518C625F86093FAA95022" />
+google_site_verification : "rsmBkezH1BNOykrU5ciONWPORUwbNq18zHrJqVkjWkc"
+bing_site_verification   : "7ABE055262A518C625F86093FAA95022"
 alexa_site_verification  :
 yandex_site_verification :
 
