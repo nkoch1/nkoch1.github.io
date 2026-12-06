@@ -248,6 +248,14 @@ description: "Explore Nils A. Koch's expertise in digital biomarkers, computatio
     </div>
   </div>
 
+  <footer class="site-footer">
+    <p>&copy; <span id="copyrightYear">{{ site.time | date: '%Y' }}</span> Nils A. Koch. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+  </script>
+
   <script>
     const menuToggle = document.getElementById('menuToggle');
     const navMenu = document.getElementById('navMenu');
