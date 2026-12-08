@@ -206,6 +206,19 @@ collections:
 
 # Defaults
 defaults:
+  # Keep legacy pages accessible without listing them in the sitemap.
+  - scope:
+      path: "_pages"
+    values:
+      sitemap: false
+  - scope:
+      path: "markdown_generator"
+    values:
+      sitemap: false
+  - scope:
+      path: "talkmap"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
@@ -229,6 +242,7 @@ defaults:
       path: ""
       type: publications
     values:
+      sitemap: false
       layout: single
       author_profile: true
       share: true
