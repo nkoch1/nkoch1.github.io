@@ -1,0 +1,302 @@
+---
+layout: none
+permalink: /portfolio.html
+title: "Portfolio | Nils A. Koch"
+description: "Browse Nils A. Koch's portfolio projects, research work, and applications in digital biomarkers and computational science."
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects - Nils A. Koch</title>
+  <meta name="description" content="Browse Nils A. Koch's portfolio projects, research work, and applications in digital biomarkers and computational science.">
+  <link rel="canonical" href="https://nkoch1.github.io/portfolio.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Nils A. Koch">
+  <meta property="og:description" content="Portfolio projects and research applications in digital biomarkers and computational science.">
+  <meta property="og:url" content="https://nkoch1.github.io/portfolio.html">
+  <meta property="og:image" content="https://nkoch1.github.io/images/NKoch_small.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .content {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 6%;
+    }
+
+    .page-title {
+      font-size: 4rem;
+      font-weight: 650;
+      letter-spacing: -0.055em;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      color: #142a33;
+    }
+
+    .page-intro {
+      font-size: 1.25rem;
+      color: #4f6262;
+      line-height: 1.75;
+      max-width: 1200px;
+      margin-bottom: 30px;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+      margin-bottom: 15px;
+    }
+
+    .portfolio-tile {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      border: 1.5px solid #39766b;
+      border-left: 4px solid #39766b;
+      border-radius: 3px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portfolio-tile:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 24px rgba(57, 118, 107, 0.15);
+    }
+
+    .portfolio-image-container {
+      width: 100%;
+      height: 250px;
+      padding: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(251, 252, 250, 0.5);
+    }
+
+    .portfolio-image {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .portfolio-title {
+      padding: 20px;
+      text-align: center;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #39766b;
+      line-height: 1.4;
+      min-height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .intro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 0px;
+      border: 0px solid #e0e9e3;
+      border-radius: 3px;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 80px 20px;
+      color: #4f6262;
+    }
+
+    .empty-state h2 {
+      font-size: 1.5rem;
+      color: #39766b;
+      margin-bottom: 15px;
+    }
+
+    @media (max-width: 1200px) {
+      .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .portfolio-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .page-title {
+        font-size: 2.5rem;
+      }
+
+      .portfolio-image {
+        height: 200px;
+        /* width: 180px; */
+      }
+    }
+
+    @media (max-width: 620px) {
+      .content {
+        padding: 0 20px;
+      }
+
+      .page-title {
+        font-size: 2rem;
+      }
+
+      .portfolio-grid {
+        gap: 20px;
+      }
+
+      .portfolio-image-container {
+        padding: 10px;
+      }
+
+      .portfolio-image {
+        height: 150px;
+      }
+
+      .portfolio-title {
+        padding: 15px;
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="mark">NK</div>
+      <div class="name">
+        Nils A. Koch
+        <small>Data Science & Analytics</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="expertise.html">Expertise</a>
+      <a href="portfolio.html">Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="intro-box">
+      <h1 class="page-title">Projects</h1>
+      <p class="page-intro">Explore a selection of projects and research work using data-driven approaches in real world data, digital biomarkers, machine learning, and computational neuroscience.</p>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+      <!-- Portfolio tiles will be populated here -->
+    </div>
+
+    <div id="emptyState" class="empty-state" style="display: none;">
+      <h2>Portfolio items coming soon</h2>
+      <p>Check back soon for projects and case studies.</p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="copyrightYear">{{ site.time | date: '%Y' }}</span> Nils A. Koch. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
+
+  <script>
+    // Portfolio data - Add your portfolio items here
+    const portfolioItems = [
+
+      {
+        title: "Geographic Variation in Parkinson's Disease Mortality: A Multi-State Analysis",
+        image: "/images/PD_mortality_map.png",
+        url: "/portfolio/PD_geographic_prioritization.html"
+      },
+      {
+        title: "Eye movement function captured via an electronic tablet informs on cognition and disease severity in Parkinson's disease",
+        image: "/images/PD_severity_classification.png",
+        url: "/portfolio/PD_severity_eye_tracking.html"
+      },
+      {
+        title: "Loss or gain of function? Effects of ion channel mutations on neuronal firing depend on the neuron type",
+        image: "/images/LOFGOF_summary.webp",
+        url: "/portfolio/LOF_GOF_modelling.html"
+      },
+      {
+        title: "Bridging between experimental datasets with a modelling approach to explain spike frequency adaptation",
+        image: "/images/SFA_graphical_abstract.jpg",
+        url: "/portfolio/SFA_macaque.html"
+      },
+      {
+        title: "Explaining network responses of molecular layer interneurons using computational models",
+        image: "/images/Gapjxns_abstract.png",
+        url: "/portfolio/MLI_network_gap_junctions.html"
+      },
+      {
+        title: "Dendritic interaction of timescales in afterdepolarization potentials and nonmonotonic spike-adding",
+        image: "/images/ADP_summary.png",
+        url: "/portfolio/ADP_spike_adding.html"
+      },
+
+    ];
+
+    const portfolioGrid = document.getElementById('portfolioGrid');
+    const emptyState = document.getElementById('emptyState');
+
+    if (portfolioItems.length > 0) {
+      portfolioItems.forEach(item => {
+        const tile = document.createElement('div');
+        tile.className = 'portfolio-tile';
+        tile.innerHTML = `
+          <div class="portfolio-image-container">
+            <img src="${item.image}" alt="${item.title}" class="portfolio-image">
+          </div>
+          <div class="portfolio-title">${item.title}</div>
+        `;
+        
+        // Add click handler to navigate to the portfolio item page
+        tile.addEventListener('click', () => {
+          window.location.href = item.url;
+        });
+        
+        // Add cursor pointer on hover via CSS is already handled, but we can enhance with pointer cursor on click
+        tile.style.cursor = 'pointer';
+        
+        portfolioGrid.appendChild(tile);
+      });
+    } else {
+      emptyState.style.display = 'block';
+      portfolioGrid.style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>

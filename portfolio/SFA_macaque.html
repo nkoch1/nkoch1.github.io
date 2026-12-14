@@ -1,0 +1,274 @@
+---
+layout: none
+permalink: /portfolio/SFA_macaque.html
+title: "Spike Frequency Adaptation | Portfolio"
+description: "Bridging between datasets using modelling to explain spike frequency adaptation."
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spike Frequency Adaptation - Nils A. Koch</title>
+  <meta name="description" content="Bridging between experimental datasets with a modelling approach to explain spike frequency adaptation.">
+  <link rel="canonical" href="https://nkoch1.github.io/portfolio/SFA_macaque.html">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .content {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 6%;
+    }
+
+    .page-title {
+      font-size: 4rem;
+      font-weight: 650;
+      letter-spacing: -0.055em;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      color: #142a33;
+    }
+
+    .intro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 0px;
+      border: 0px solid #e0e9e3;
+      border-radius: 3px;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      color: #4f6262;
+    }
+
+    .project-meta-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-meta-label {
+      font-size: 0.9rem;
+      color: #39766b;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 5px;
+    }
+
+    .project-image {
+      width: 100%;
+      max-width: 600px;
+      margin: 40px 0;
+      border: 1.5px solid #39766b;
+      border-radius: 3px;
+    }
+
+    .project-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #4f6262;
+    }
+
+    .project-content h2 {
+      font-size: 1.8rem;
+      color: #39766b;
+      margin: 40px 0 20px 0;
+      font-weight: 700;
+    }
+
+    .project-content p {
+      margin-bottom: 20px;
+    }
+
+    .project-content ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+
+    .project-content li {
+      padding-left: 25px;
+      position: relative;
+      margin-bottom: 15px;
+    }
+
+    .project-content li:before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #39766b;
+      font-weight: 700;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 40px;
+      color: #39766b;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .back-link:hover {
+      transform: translateX(-5px);
+    }
+
+    .back-link:before {
+      content: '← ';
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 0 20px;
+      }
+
+      .page-title {
+        font-size: 2rem;
+      }
+
+      .project-meta {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="mark">NK</div>
+      <div class="name">
+        Nils A. Koch
+        <small>Data Science & Analytics</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="../index.html">Home</a>
+      <a href="../expertise.html">Expertise</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../cv.html">CV</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="intro-box">
+      <h1 class="page-title">Spike frequency adaptation in primate lateral prefrontal cortex neurons results from interplay between intrinsic properties and circuit dynamics</h1>
+    </div>
+
+    <div class="project-meta">
+      <div class="project-meta-item">
+        <span class="project-meta-label">Focus Area</span>
+        <span>Computational Neuroscience & Cellular Physiology</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label">Methods</span>
+        <span>Patch-clamp Electrophysiology, Biophysical Modeling, Circuit Simulations</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label">Publication</span>
+        <span><a href="https://doi.org/10.1016/j.celrep.2024.115159" target="_blank" style="color: #39766b; font-weight: 600; text-decoration: none;">Cell Reports (2025)</a></span>
+      </div>
+    </div>
+
+    <img src="../images/SFA_graphical_abstract.jpg" alt="Spike Frequency Adaptation" class="project-image">
+
+    <div class="project-content">
+      <h2>Objective</h2>
+      <p>This study characterizes spike frequency adaptation (SFA) in neurons from the primate lateral prefrontal cortex (LPFC), a
+        and uses computational biophysical model to bridge across experimental scales, from single neurons probed in isolation to 
+        neurons recorded within local circuits during behaviour, to uncover cellular and circuit-level mechanisms governing this fundamental neuronal property in a cognitive control system.</p>
+
+      <h2>Scientific Rationale</h2>
+      <p>The lateral prefrontal cortex mediates executive functions including working memory, cognitive flexibility,
+         and decision-making. Spike frequency adaptation is the reduction in firing rate during sustained 
+         input and influences information encoding and network stability. Mechanistic understanding of adaptation 
+         in primate LPFC neurons provides insight into the role cellular diversity and local circuit network 
+         dynamics on LPFC activity and may provide the basis for understanding of LPFC driven cognitive processes such 
+         executive functions. </p>
+
+      <h2>Research Questions</h2>
+      <ul>
+        <!-- <li>What ionic mechanisms govern spike frequency adaptation in primate LPFC neurons?</li> -->
+        <li>How do circuit-level properties modulate adaptation observed in isolated neurons?</li>
+        <li>What circuit mechanisms contribute to the modulation of spike frequency adaptation in primate LPFC neurons?</li> 
+        <li>How do intrinsic and synaptic mechanisms interact to shape adaptation in LPFC neurons?</li>
+        <li>Can biophysical models bridge between the single-neuron and circuit levels and provide insights into what drives
+           adaptation in primate LPFC neurons during behavior?</li>
+        <!-- <li>What computational role does adaptation play in prefrontal cortex circuit function?</li> -->
+      </ul>
+
+      <h2>Methodology</h2>
+      <p>Whole-cell patch-clamp recordings were obtained from isolated primate LPFC neurons in brain slices as well as extracellular
+        recordings in behaving primates. Detailed biophysical models were fit to the isolated neuron data, and simulated 
+        circuit-level interactions with realistic data-driven network connectivity. This integrated approach enabled evaluation of 
+        which mechanisms are necessary and sufficient to reproduce observed adaptation seen in LPFC neurons during behavior.</p>
+
+      <h2>Key Findings</h2>
+      <ul>
+        <!-- <li>Specific voltage- and calcium-dependent potassium currents constitute the primary intrinsic drivers of -->
+           <!-- spike frequency adaptation</li> -->
+        <!-- <li>Biophysically-based computational models successfully predict adaptation across multiple stimulation  -->
+          <!-- paradigms and cell types</li> -->
+        <li>Hybrid data-driven biophysically-based modeling bridges the gap between in vitro and in vivo neural responses</li>
+        <li>Circuit-level inhibition is vital for adaptation of LPFC neurons during behaviour, suggesting an important role
+          of local inhibitory circuits in LPFC dependent cognitive functions. </li>
+        <li>The balance between intrinsic cellular adaptation and circuit feedback determines firing 
+          dynamics relevant to cognitive operations</li>
+      </ul>
+
+      <h2>Clinical and Mechanistic Implications</h2>
+      <p>Adaptation contributes to signal filtering, network stabilization, and dynamic gain control. In this work we discover 
+        the interaction between intrinsic neuronal properties and inhibitory circuit dynamics within the LPFC, which raises the question 
+        of how extensively it shapes LPFC activity and dysnfunction associated with executive functions, motor planning, and decision-making.
+        As a result, dysregulation of these adaptation mechanisms and interaction may contribute to cognitive symptoms a number of neurological
+        conditions with cognitive deficits. Additionally, this work suggests that large-scale cortical network models and artificial neural networks, which 
+        often rely on homogeneous neuron populations and prioritize network connectivity, could benefit from
+        incorporating the circuit motifs and intrinsic neuronal properties.
+          </p>
+
+
+      <h2>Publication</h2>
+      <p><strong>Koch, N.A.</strong>, et al. (2025). "Spike frequency adaptation in primate lateral prefrontal cortex neurons results from interplay between intrinsic properties and circuit dynamics." <em>Cell Reports</em>. <a href="https://doi.org/10.1016/j.celrep.2024.115159" target="_blank">https://doi.org/10.1016/j.celrep.2024.115159</a></p>
+          
+      <h2>Code Repository</h2>
+      <p>The code and models used in this study are available at the following repository:&nbsp; <a href="https://github.com/nkoch1/LPFC_adaptation" target="_blank">https://github.com/nkoch1/LPFC_adaptation</a></p>
+    
+    
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="copyrightYear">{{ site.time | date: '%Y' }}</span> Nils A. Koch. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
+
+</body>
+</html>

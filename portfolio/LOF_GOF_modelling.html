@@ -1,0 +1,245 @@
+---
+layout: none
+permalink: /portfolio/LOF_GOF_modelling.html
+title: "Ion Channel Mutations | Portfolio"
+description: "Loss or gain of function? Effects of ion channel mutations on neuronal firing depend on the neuron type."
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ion Channel Mutations - Nils A. Koch</title>
+  <meta name="description" content="Investigating how ion channel mutations differentially affect neuronal firing properties across cell types.">
+  <link rel="canonical" href="https://nkoch1.github.io/portfolio/LOF_GOF_modelling.html">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .content {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 6%;
+    }
+
+    .page-title {
+      font-size: 4rem;
+      font-weight: 650;
+      letter-spacing: -0.055em;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      color: #142a33;
+    }
+
+    .intro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 0px;
+      border: 0px solid #e0e9e3;
+      border-radius: 3px;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      color: #4f6262;
+      flex-wrap: wrap;
+    }
+
+    .project-meta-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-meta-label {
+      font-size: 0.9rem;
+      color: #39766b;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 5px;
+    }
+
+    .project-meta-item a {
+      color: #39766b;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.3s;
+    }
+
+    .project-meta-item a:hover {
+      text-decoration: underline;
+    }
+
+    .project-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #4f6262;
+    }
+
+    .project-content h2 {
+      font-size: 1.8rem;
+      color: #39766b;
+      margin: 40px 0 20px 0;
+      font-weight: 700;
+    }
+
+    .project-content p {
+      margin-bottom: 20px;
+    }
+
+    .project-content ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+
+    .project-content li {
+      padding-left: 25px;
+      position: relative;
+      margin-bottom: 15px;
+    }
+
+    .project-content li:before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #39766b;
+      font-weight: 700;
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 0 20px;
+      }
+
+      .page-title {
+        font-size: 2rem;
+      }
+
+      .project-meta {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="mark">NK</div>
+      <div class="name">
+        Nils A. Koch
+        <small>Data Science & Analytics</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="../index.html">Home</a>
+      <a href="../expertise.html">Expertise</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../cv.html">CV</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="intro-box">
+      <h1 class="page-title">Loss or gain of function? Effects of ion channel mutations on neuronal firing depend on the neuron type</h1>
+    </div>
+
+    <div class="project-meta">
+      <div class="project-meta-item">
+        <span class="project-meta-label">Focus Area</span>
+        <span>Computational Neuroscience & Genetic Neurological Disorders</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label">Methods</span>
+        <span>Biophysical Modeling, Parameter Sensitivity Analysis, Ion Channel Dynamics</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label">Publication</span>
+        <span><a href="https://doi.org/10.3389/fneur.2023.1194811" target="_blank">Frontiers in Neurology (2023)</a></span>
+      </div>
+    </div>
+
+    <div class="project-content">
+      <h2>Objective</h2>
+      <p>This work synthesizes evidence regarding the neuron-type-dependent effects of ion channel mutations on neuronal excitability and firing dynamics and 
+        demonstrates that identical genetic mutations in the same ion channels produce markedly different functional outcomes depending on 
+        the target neuron type, challenging the notion that mutations have uniform loss-of-function or gain-of-function effects.</p>
+
+      <h2>Scientific Rationale</h2>
+      <p>Ion channel mutations account for a proportion of inherited neurological and neuropsychiatric disorders. Current clinical interpretation 
+        often classifies mutations as loss-of-function or gain-of-function based on the mutation's effects on ion channel kinetics. However, this classification 
+        frequently fails to predict phenotypic outcomes and patient symptoms. In particular the cell-type specific intrinsic properties of neurons critically 
+        influence how mutations impact neuronal excitability. Such neuron-type specificity is likely vital for successful precision medicine treatment 
+        approaches</p>
+
+      <h2>Key Questions - TODO</h2>
+      <ul>
+        <li>How the outcome of ionic current kinetic changes on firing depends on neuronal cell type?</li>
+        <li>Are the effects of ion channel mutations consistent on rheobase and the slope of the steady-state fI-curve across neuron types?</li>
+        <li>Can mutations inducing loss of function (LOF) and gain of function (GOF) mutations on the biophysical level (i.e. on the ionic currents)
+          be directly transferred to the increases or decreases in excitability at the level of neuronal firing?</li>
+      </ul>
+
+      <h2>Approach</h2>
+      <p>  A diverse set of conductance-based neuronal models are used to bridge the gap between altered ionic currents and firing in a systematic 
+        and efficient way. This was done by characterizing firing responses with two measures (rheobase and the slope of the steady-state fI-curve)
+        and simulating the response of a repertoire of different neuronal models to changes in single current parameters. Further simulations also allowed 
+        the assessment of the impact of more complex changes as they were observed for specific KCNA1 
+        mutations that are associated with episodic ataxia type 1.
+      </p>
+
+      <h2>Key Findings</h2>
+      <ul>
+        <li>Identical channel mutations can produce fundamentally different effects on excitability depending on the neuron's intrinsic electrophysiological properties</li>
+        <li>The effects caused by different mutations depend on the properties of the other ion channels expressed in a neuron and therefore depend on
+           the channel ensemble of a specific neuron type.</li>
+        <li>Specifically, changes to single ionic current properties, as well as known EA1 associated KCNA1 mutations showed consistent effects on the rheobase across 
+          neuron types, whereas the effects on the slope of the steady-state fI-curve depended on the neuron type. </li>
+        <li>Therefore, loss of function (LOF) and gain of function (GOF) on the biophysical level cannot be uniquely transferred to the level of neuronal firing</li>
+      </ul>
+
+      <h2>Clinical and Mechanistic Implications</h2>
+      <p>The classification of ion channel mutatations as loss or gain of function at the level of ionic currents should only be transferred with caution 
+        to loss or gain of function at the firing level as the neuron type in which the mutant ion channel is expressed in may provide valuable insight 
+        into the functional consequences of an ion channel mutation. The complexity and nuances of the nervous system, including neuron-type dependent 
+        firing effects of channelopathies explored here, likely underlie shortcomings in current treatment approaches in patients with channelopathies. As such, 
+        accounting for neuron-type dependent firing effects provides an opportunity to improve the efficacy and precision in personalized medicine approaches.</p>
+
+      <h2>Publication</h2>
+      <p><strong>Koch, N.A.</strong>, et al. (2023). "Loss or gain of function? Effects of ion channel mutations on neuronal firing depend on the neuron type." <em>Frontiers in Neurology</em>. <a href="https://doi.org/10.3389/fneur.2023.1194811" target="_blank">https://doi.org/10.3389/fneur.2023.1194811</a></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="copyrightYear">{{ site.time | date: '%Y' }}</span> Nils A. Koch. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
+
+</body>
+</html>

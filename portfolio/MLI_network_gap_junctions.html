@@ -1,0 +1,260 @@
+---
+layout: none
+permalink: /portfolio/MLI_network_gap_junctions.html
+title: "MLI Network Models | Portfolio"
+description: "Explaining network responses of molecular layer interneurons using computational models."
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MLI Network Models - Nils A. Koch</title>
+  <meta name="description" content="Explaining network responses of molecular layer interneurons using computational models.">
+  <link rel="canonical" href="https://nkoch1.github.io/portfolio/MLI_network_gap_junctions.html">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .content {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 6%;
+    }
+
+    .page-title {
+      font-size: 4rem;
+      font-weight: 650;
+      letter-spacing: -0.055em;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      color: #142a33;
+    }
+
+    .intro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      padding: 0px;
+      border: 0px solid #e0e9e3;
+      border-radius: 3px;
+      margin-bottom: 30px;
+      font-size: 2rem;
+    }
+
+    .project-meta {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+      color: #4f6262;
+    }
+
+    .project-meta-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-meta-label {
+      font-size: 0.9rem;
+      color: #39766b;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 5px;
+    }
+
+    .project-image {
+      width: 100%;
+      max-width: 600px;
+      margin: 40px 0;
+      border: 1.5px solid #39766b;
+      border-radius: 3px;
+    }
+
+    .project-content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: #4f6262;
+    }
+
+    .project-content h2 {
+      font-size: 1.8rem;
+      color: #39766b;
+      margin: 40px 0 20px 0;
+      font-weight: 700;
+    }
+
+    .project-content p {
+      margin-bottom: 20px;
+    }
+
+    .project-content ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+
+    .project-content li {
+      padding-left: 25px;
+      position: relative;
+      margin-bottom: 15px;
+    }
+
+    .project-content li:before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: #39766b;
+      font-weight: 700;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 40px;
+      color: #39766b;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .back-link:hover {
+      transform: translateX(-5px);
+    }
+
+    .back-link:before {
+      content: '← ';
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 0 20px;
+      }
+
+      .page-title {
+        font-size: 2rem;
+      }
+
+      .project-meta {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <div class="mark">NK</div>
+      <div class="name">
+        Nils A. Koch
+        <small>Data Science & Analytics</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="../index.html">Home</a>
+      <a href="../expertise.html">Expertise</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../cv.html">CV</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="content">
+    <div class="intro-box">
+      <h1 class="page-title">Gap junctional coupling of molecular layer interneurons enables transient NMDA-driven synchronization</h1>
+    </div>
+
+    <div class="project-meta">
+      <div class="project-meta-item">
+        <span class="project-meta-label">Focus Area</span>
+        <span>Network Neuroscience & Cerebellar Circuits</span>
+      </div>
+      <div class="project-meta-item">
+        <span class="project-meta-label">Methods</span>
+        <span>Computational Network Modeling, Electrophysiology, Synchronization, Gap Junctional Coupling</span>
+      </div>
+    </div>
+
+    <img src="../images/Gapjxns_abstract.png" alt="MLI Network Models" class="project-image">
+
+    <div class="project-content">
+      <h2>Objective</h2>
+      <p>This study characterizes the role of gap junctional coupling in molecular layer interneuron (MLI) network dynamics, using 
+        network-level computational modeling to elucidate how electrical synapses interact with chemical synaptic transmission to generate 
+        sensory-driven  coordinated population activity in these cerebellar interneurons.</p>
+
+      <h2>Scientific Context</h2>
+      <p>Molecular layer interneurons (MLIs) play a crucial role in modulating the output of the cerebellar cortex 
+        through their inhibition of Purkinje cells. Purkinje cells are the output neurons of the cerebellar cortex and are vital for
+        cerebellar function including motor coordination and learning. Voltage-imaging has recently enabled direct observation of hundreds 
+        of MLIs simultaneously, revealing their coordinated activity patterns. Cerebellar molecular layer interneurons are characterized by
+        gap junctional coupling and the mechanisms by which these electrical synapses contribute to population dynamics remain 
+        incompletely understood.</p>
+
+      <h2>Research Questions</h2>
+      <ul>
+        <li>Three phenomemon (initial synchrony, damped network oscillations, longer-term elevated firing) underlie MLI network responses to sensory stimuli. 
+          What inputs and processes drive these distinct phases of network activity in vivo?</li>
+        <li>What is the contribution of gap junctional coupling to network-level activity and synchronization of MLIs?</li>
+        <li>What are the contributions and interactions of excitatory input, electrical coupling and GABAergic inhibition in shaping network activity?</li>
+        <li>How do the different timescale excitatory inputs, particularly AMPA andNMDA receptor signaling modulate the network activity?</li>
+      </ul>
+
+      <h2>Methodology</h2>
+      <p>A large-scale computational network model was developed incorporating key features of the MLI network: passive dendritic properties, experimentally-derived gap junction distribution in the sagittal plane, 
+        heterogeneous intrinsic firing rates (20–55 Hz), voltage-dependent ion channels (Na, K, Ca), and synaptic conductances (GABA, AMPA, NMDA). 
+        Network simulations systematically varied excitatory input strength, as well as electrical and chemical synaptic strengths to 
+        identify mechanisms generating the observed network responses to sensory input in vivo.</p>
+
+      <h2>Key Findings</h2>
+      <ul>
+        <li> NMDA mediated input  is required to produce the transient population synchronization and elevated firing rates seen at the population level in vivo,</li>
+        <li>Gap junctional coupling is necessary and sufficient to drive transient population synchronization</li>
+        <li>GABAergic inhibition between MLIs augments rather gap junction-mediated synchronization, indicating cooperative
+           rather than competitive interactions</li>
+        <li>The combined electrical-chemical synaptic architecture creates a robust, tunable system for rapid population coordination</li>
+      </ul>
+
+      <h2>Functional and Translational Significance</h2>
+      <p>Electrical synapses enable cerebellar circuits to transiently synchronize, a phenomenon that has is associated with
+        sensory evoked motor responses, precise timing of cerebellar output, and cerebellar learning. As MLIs crucially regulate Purkinje cell activity,
+        these findings have direct relevance to understanding cerebellar dysfunction in ataxias, autism spectrum disorder, and motor learning deficits. 
+        Additionally, the principles identified here may apply to other electrical synapse-dependent circuits including retinal networks, 
+        thalamic circuits, and brainstem motor systems.</p>
+
+      <h2>Publication</h2>
+      <p><strong>Koch, N.A.</strong> and <strong>Khadra, A.</strong> (2026). "Gap junctional coupling of molecular layer interneurons enables transient NMDA-driven synchronization." (Accepted at the Journal of Physiology)</p>
+      
+      <h2>Code Repository</h2>
+      <p>The code and models used in this study are available at the following repository:&nbsp; <a href="https://github.com/nkoch1/MLI_synch_2026" target="_blank">https://github.com/nkoch1/MLI_synch_2026</a></p>
+    
+
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="copyrightYear">{{ site.time | date: '%Y' }}</span> Nils A. Koch. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
+
+</body>
+</html>
