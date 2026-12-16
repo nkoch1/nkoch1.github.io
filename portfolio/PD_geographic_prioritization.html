@@ -1,94 +1,160 @@
-<!DOCTYPE html>
+---
+layout: none
+permalink: /portfolio/PD_geographic_prioritization.html
+title: "Parkinson's Disease Geographic Prioritization | Portfolio"
+description: "Geographic variation in Parkinson's disease mortality across U.S. states, using a multi-state analysis of CDC WONDER data."
+---
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parkinson's Disease Geographic Prioritization</title>
-    
-<style>
-    body {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        line-height: 1.6;
-        color: #333;
-        max-width: 900px;
-        margin: 0 auto;
-        padding: 20px;
-        background-color: #f9f9f9;
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geographic Variation in Parkinson's Disease Mortality - Nils A. Koch</title>
+  <meta name="description" content="Geographic variation in Parkinson's disease mortality across U.S. states, using a multi-state analysis of CDC WONDER data.">
+  <link rel="canonical" href="https://nkoch1.github.io/portfolio/PD_geographic_prioritization.html">
+  <link rel="stylesheet" href="../style.css">
+  <style>
+    .content {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 6%;
     }
-    h1, h2, h3, h4, h5, h6 {
-        color: #2c3e50;
-        margin-top: 24px;
-        margin-bottom: 16px;
-        font-weight: 600;
-    }
-    h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
-    h2 { border-bottom: 1px solid #eee; padding-bottom: 5px; }
-    code {
-        background-color: #f6f8fa;
-        padding: 2px 6px;
-        border-radius: 3px;
-        font-family: 'Courier New', monospace;
-        font-size: 0.9em;
-    }
-    pre {
-        background-color: #f6f8fa;
-        padding: 12px;
-        border-radius: 6px;
-        overflow-x: auto;
-        border-left: 4px solid #0366d6;
-    }
-    pre code {
-        background-color: transparent;
-        padding: 0;
-    }
-    blockquote {
-        border-left: 4px solid #ddd;
-        margin: 0;
-        padding-left: 16px;
-        color: #666;
-    }
-    table {
-        border-collapse: collapse;
-        width: 100%;
-        margin: 16px 0;
-    }
-    table th, table td {
-        border: 1px solid #ddd;
-        padding: 12px;
-        text-align: left;
-    }
-    table th {
-        background-color: #f6f8fa;
-        font-weight: 600;
-    }
-    table tr:nth-child(even) {
-        background-color: #f9f9f9;
-    }
-    a {
-        color: #0366d6;
-        text-decoration: none;
-    }
-    a:hover {
-        text-decoration: underline;
-    }
-    img {
-        max-width: 100%;
-        height: auto;
-        display: block;
-        margin: 20px 0;
-    }
-    ul, ol {
-        margin: 16px 0;
-        padding-left: 2em;
-    }
-    li {
-        margin: 8px 0;
-    }
-</style>
 
+    .page-title {
+      font-size: 4rem;
+      font-weight: 650;
+      letter-spacing: -0.055em;
+      line-height: 1.1;
+      margin-bottom: 30px;
+      color: #142a33;
+    }
+
+    .intro-box {
+      background: rgba(251, 252, 250, 0.7);
+      backdrop-filter: blur(8px);
+      margin-bottom: 30px;
+    }
+
+    .project-content {
+      color: #4f6262;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .project-content p {
+      margin-bottom: 20px;
+    }
+
+    .project-content h2 {
+      margin: 40px 0 20px;
+      color: #39766b;
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    .project-content h3 {
+      margin: 30px 0 15px;
+      color: #39766b;
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .project-content h4 {
+      margin: 25px 0 15px;
+      color: #39766b;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .project-content a {
+      color: #39766b;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+
+    .project-content ul,
+    .project-content ol {
+      margin: 20px 0;
+      padding-left: 2em;
+    }
+
+    .project-content li {
+      margin-bottom: 12px;
+    }
+
+    .project-content img {
+      margin: 20px 0;
+      border: 1px solid rgba(57, 118, 107, 0.25);
+      border-radius: 3px;
+    }
+
+    .dashboard-frame {
+      display: block;
+      width: 100%;
+      height: 1000px;
+      margin: 20px 0;
+      border: 1px solid rgba(57, 118, 107, 0.25);
+      border-radius: 3px;
+    }
+
+    .project-content table {
+      width: 100%;
+      margin: 20px 0;
+      border-collapse: collapse;
+    }
+
+    .project-content th,
+    .project-content td {
+      padding: 12px;
+      border: 1px solid rgba(57, 118, 107, 0.25);
+      text-align: left;
+    }
+
+    .project-content th {
+      background: rgba(57, 118, 107, 0.08);
+    }
+
+    @media (max-width: 768px) {
+      .content {
+        padding: 0 20px;
+      }
+
+      .page-title {
+        font-size: 2rem;
+      }
+
+      .dashboard-frame {
+        height: 700px;
+      }
+    }
+  </style>
 </head>
 <body>
-<h1 id="geographic-variation-in-parkinsons-disease-mortality-a-multi-state-analysis">Geographic Variation in Parkinson's Disease Mortality: A Multi-State Analysis</h1>
+  <header class="header">
+    <div class="brand">
+      <div class="mark">NK</div>
+      <div class="name">
+        Nils A. Koch
+        <small>Data Science & Analytics</small>
+      </div>
+    </div>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <nav class="nav" id="navMenu">
+      <a href="../index.html">Home</a>
+      <a href="../expertise.html">Expertise</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../publications.html">Publications</a>
+      <a href="../cv.html">CV</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="content">
+    <div class="intro-box">
+      <h1 class="page-title" id="geographic-variation-in-parkinsons-disease-mortality-a-multi-state-analysis">Geographic Variation in Parkinson's Disease Mortality: A Multi-State Analysis</h1>
+    </div>
+    <div class="project-content">
 <p>This analysis examines geographic variation in Parkinson's disease mortality across the United States, using CDC WONDER mortality data from 2018 to 2024. The objective is to identify states with statistically significant elevations in age-adjusted mortality rates and to distinguish robust patterns from statistical artifacts through a series of confirmatory analyses.</p>
 <p>Using CDC WONDER data spanning 2018 to 2024, this work employs a structured screening methodology to identify states warranting further epidemiologic investigation. Following a rigorous three-step validation protocol, six states emerged with consistent evidence of elevated Parkinson's-related mortality: <strong>Nebraska, Minnesota, Utah, Oregon, Idaho, and Texas.</strong></p>
 <p>These states demonstrate statistical significance not only in the initial screening but across multiple robustness checks, suggesting patterns worthy of closer examination for potential public health or epidemiologic insights.</p>
@@ -144,10 +210,7 @@ States with large numbers of deaths exhibit minimal shrinkage; their raw and mod
 <hr />
 <h2 id="results-states-meeting-validation-criteria">Results: States Meeting Validation Criteria</h2>
 <p><a href="./figures/q1_stakeholder_dashboard.html">Open the interactive model estimates figure</a><br />
-<a href="https://app.powerbi.com/view?r=eyJrIjoiZjJmYzE1NTItMzYxOC00N2Q4LWJiNjctNGM3OTQxMWFmMGVkIiwidCI6ImNkMzE5NjcxLTUyZTctNGE2OC1hZmE5LWZjZjhmODlmMDllYSIsImMiOjN9">Open the power BI dashboard online</a>
-
-<!-- <iframe title="Q1_geo_prioritization" width="1250" height="1000" src="https://app.powerbi.com/view?r=eyJrIjoiZjJmYzE1NTItMzYxOC00N2Q4LWJiNjctNGM3OTQxMWFmMGVkIiwidCI6ImNkMzE5NjcxLTUyZTctNGE2OC1hZmE5LWZjZjhmODlmMDllYSIsImMiOjN9" frameborder="0" allowFullScreen="true"></iframe> -->
-
+<a href="https://app.powerbi.com/view?r=eyJrIjoiZjJmYzE1NTItMzYxOC00N2Q4LWJiNjctNGM3OTQxMWFmMGVkIiwidCI6ImNkMzE5NjcxLTUyZTctNGE2OC1hZmE5LWZjZjhmODlmMDllYSIsImMiOjN9">Open the Power BI dashboard online</a></p>
 <div style="width: 100%; max-width: 100%; overflow: hidden;">
   <iframe 
     src="https://app.powerbi.com/view?r=eyJrIjoiZjJmYzE1NTItMzYxOC00N2Q4LWJiNjctNGM3OTQxMWFmMGVkIiwidCI6ImNkMzE5NjcxLTUyZTctNGE2OC1hZmE5LWZjZjhmODlmMDllYSIsImMiOjN9" 
@@ -156,8 +219,7 @@ States with large numbers of deaths exhibit minimal shrinkage; their raw and mod
   </iframe>
 </div>
 
-<!-- <img alt="State-level plot connecting raw standardized mortality ratios to shrunken estimates with model intervals" src="./assets/q1_summary_dashboard.png" /> -->
-<em>Overall summary of states with elevated Parkinson's mortality after initial identification and three confirmatory checks.</em></p>
+<p><em>Overall summary of states with elevated Parkinson's mortality after initial identification and three confirmatory checks.</em></p>
 <p>Six states demonstrated statistically elevated Parkinson's mortality that satisfied all three confirmatory checks: <strong>Nebraska, Minnesota, Utah, Oregon, Idaho, and Texas.</strong> These states warrant consideration for further investigation based on the consistency and robustness of their elevated mortality signals.</p>
 <p>Importantly, the identification of geographic variation does <strong>not</strong> establish causation. Elevated mortality in these states may reflect multiple, non-mutually-exclusive factors, including but not limited to: differences in diagnostic ascertainment and coding practices, variation in survival time post-diagnosis, occupational or environmental exposures, demographic composition, or access to specialized neurologic care.</p>
 <p>The purpose of this analysis is to identify plausible geographic signals and to prioritize jurisdictions for detailed epidemiologic study. It is <strong>not</strong> intended to rank states by disease burden or to serve as a comprehensive mortality assessment.</p>
@@ -191,5 +253,29 @@ States with large numbers of deaths exhibit minimal shrinkage; their raw and mod
 
 <hr />
 <p><em>Analysis conducted using CDC WONDER mortality data for 2018–2024, with Parkinson's disease (ICD-10 G20) counted as any mention on the death certificate. All rates are age-adjusted to the 2000 U.S. population standard and expressed per 100,000 population.</em></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="copyrightYear">{{ site.time | date: '%Y' }}</span> Nils A. Koch. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('copyrightYear').textContent = new Date().getFullYear();
+  </script>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('active');
+      });
+    });
+  </script>
 </body>
 </html>
